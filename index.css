@@ -1,0 +1,80 @@
+body {
+    margin: 0;
+    height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    background-color: #1B244A;
+    width: 575px;
+    height: 385px;
+}
+
+.teams {
+    display: flex;
+    gap: 80px;
+}
+
+p {
+    margin: 0;
+}
+
+h3 {
+    color: #EEEEEE;
+    text-align: center;
+    font-size: 40px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: bold;
+    margin-bottom: 30px;
+}
+
+.score {
+    background-color: #080001;
+    border-radius: 5px;
+    text-align: center;
+    color: #F94F6D;
+    font-family: cursed;
+    height: 119px;
+    width: 155px;
+    font-size: 90px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    margin-bottom: 20px;
+}
+
+@font-face {
+    font-family: cursed;
+    src: url(cursed.ttf);
+}
+
+button {
+    color: #9AABD8;
+    font-family: cursed; 
+    background-color: transparent;
+    border: #9AABD8 solid 2px; 
+    padding: 10px; 
+    border-radius: 5px;
+    margin: 1px 3px;
+    width: 45px;
+    cursor: pointer;
+}
+
+.reset {
+    margin-top: 25px;
+}
+
+#reset-button {
+    width: auto;
+    padding: 10px 25px;
+}
